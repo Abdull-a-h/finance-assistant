@@ -1,0 +1,79 @@
+date,amount,merchant,category,type,description
+2025-12-03,82.50,Whole Foods Market,Groceries,debit,Weekly groceries
+2025-12-05,14.99,Netflix,Subscriptions,debit,Monthly subscription
+2025-12-06,38.20,Uber Eats,Dining,debit,Dinner delivery
+2025-12-10,9.99,Spotify,Subscriptions,debit,Music subscription
+2025-12-12,1250.00,Riverside Apartments,Housing,debit,December rent
+2025-12-14,45.00,Shell Gas Station,Transport,debit,Gas fill-up
+2025-12-15,3500.00,ACME Corp Payroll,Income,credit,December salary
+2025-12-17,65.40,Trader Joes,Groceries,debit,Groceries
+2025-12-19,22.80,Chipotle,Dining,debit,Lunch
+2025-12-21,199.00,Amazon,Shopping,debit,Household items
+2025-12-23,12.99,Disney+,Subscriptions,debit,Streaming
+2025-12-25,88.00,CVS Pharmacy,Health,debit,Prescriptions
+2025-12-28,34.50,Starbucks,Dining,debit,Coffee x5
+2026-01-02,79.30,Whole Foods Market,Groceries,debit,Weekly groceries
+2026-01-04,9.99,Spotify,Subscriptions,debit,Music subscription
+2026-01-07,55.00,Olive Garden,Dining,debit,Dinner
+2026-01-10,1250.00,Riverside Apartments,Housing,debit,January rent
+2026-01-11,14.99,Netflix,Subscriptions,debit,Monthly subscription
+2026-01-12,3500.00,ACME Corp Payroll,Income,credit,January salary
+2026-01-14,44.00,BP Gas Station,Transport,debit,Gas fill-up
+2026-01-16,320.00,Apple Store,Shopping,debit,AirPods
+2026-01-18,68.90,Costco,Groceries,debit,Bulk groceries
+2026-01-20,19.99,Adobe Creative Cloud,Subscriptions,debit,Creative subscription
+2026-01-22,28.50,Shake Shack,Dining,debit,Lunch
+2026-01-25,750.00,Dr. Smith Dental,Health,debit,Dental work
+2026-01-27,41.20,Lyft,Transport,debit,Rides
+2026-02-01,80.10,Whole Foods Market,Groceries,debit,Weekly groceries
+2026-02-04,14.99,Netflix,Subscriptions,debit,Monthly subscription
+2026-02-05,9.99,Spotify,Subscriptions,debit,Music subscription
+2026-02-07,55.20,Thai Palace,Dining,debit,Dinner
+2026-02-10,1250.00,Riverside Apartments,Housing,debit,February rent
+2026-02-12,3500.00,ACME Corp Payroll,Income,credit,February salary
+2026-02-14,48.00,Shell Gas Station,Transport,debit,Gas fill-up
+2026-02-16,89.99,Gymshark,Shopping,debit,Gym clothes
+2026-02-19,71.40,Trader Joes,Groceries,debit,Groceries
+2026-02-20,12.99,Disney+,Subscriptions,debit,Streaming
+2026-02-22,22.00,Starbucks,Dining,debit,Coffee
+2026-02-25,18.50,Uber,Transport,debit,Rides
+2026-02-28,450.00,AMZN MKTP US 3X9K2,Shopping,debit,Unknown Amazon charge
+2026-03-01,85.60,Whole Foods Market,Groceries,debit,Weekly groceries
+2026-03-03,14.99,Netflix,Subscriptions,debit,Monthly subscription
+2026-03-05,9.99,Spotify,Subscriptions,debit,Music subscription
+2026-03-08,67.80,Cheesecake Factory,Dining,debit,Dinner
+2026-03-10,1250.00,Riverside Apartments,Housing,debit,March rent
+2026-03-11,3500.00,ACME Corp Payroll,Income,credit,March salary
+2026-03-13,43.50,BP Gas Station,Transport,debit,Gas fill-up
+2026-03-15,19.99,Adobe Creative Cloud,Subscriptions,debit,Creative subscription
+2026-03-17,155.00,Best Buy,Shopping,debit,Cable and accessories
+2026-03-20,77.20,Costco,Groceries,debit,Bulk groceries
+2026-03-23,12.99,Disney+,Subscriptions,debit,Streaming
+2026-03-25,35.00,Planet Fitness,Health,debit,Monthly gym
+2026-03-27,29.80,Panda Express,Dining,debit,Lunch
+2026-04-01,82.40,Whole Foods Market,Groceries,debit,Weekly groceries
+2026-04-03,14.99,Netflix,Subscriptions,debit,Monthly subscription
+2026-04-05,9.99,Spotify,Subscriptions,debit,Music subscription
+2026-04-07,88.00,Nobu Restaurant,Dining,debit,Special dinner
+2026-04-10,1250.00,Riverside Apartments,Housing,debit,April rent
+2026-04-12,3500.00,ACME Corp Payroll,Income,credit,April salary
+2026-04-14,52.00,Shell Gas Station,Transport,debit,Gas fill-up
+2026-04-16,12.99,Disney+,Subscriptions,debit,Streaming
+2026-04-18,19.99,Adobe Creative Cloud,Subscriptions,debit,Creative subscription
+2026-04-20,210.00,Zara,Shopping,debit,Summer clothes
+2026-04-22,35.00,Planet Fitness,Health,debit,Monthly gym
+2026-04-24,74.30,Trader Joes,Groceries,debit,Groceries
+2026-04-26,19.00,Starbucks,Dining,debit,Coffee
+2026-04-28,1200.00,Alaska Airlines,Transport,debit,Flight tickets
+2026-05-01,90.20,Whole Foods Market,Groceries,debit,Weekly groceries
+2026-05-03,14.99,Netflix,Subscriptions,debit,Monthly subscription
+2026-05-05,9.99,Spotify,Subscriptions,debit,Music subscription
+2026-05-07,42.00,Chipotle,Dining,debit,Dinner
+2026-05-10,1250.00,Riverside Apartments,Housing,debit,May rent
+2026-05-12,3500.00,ACME Corp Payroll,Income,credit,May salary
+2026-05-14,46.00,BP Gas Station,Transport,debit,Gas fill-up
+2026-05-16,12.99,Disney+,Subscriptions,debit,Streaming
+2026-05-18,19.99,Adobe Creative Cloud,Subscriptions,debit,Creative subscription
+2026-05-20,35.00,Planet Fitness,Health,debit,Monthly gym
+2026-05-22,68.50,Trader Joes,Groceries,debit,Groceries
+2026-05-25,31.00,Starbucks,Dining,debit,Coffee
